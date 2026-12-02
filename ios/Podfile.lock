@@ -1,0 +1,104 @@
+PODS:
+  - cunning_document_scanner (1.0.0):
+    - Flutter
+  - devicelocale (0.0.1):
+    - Flutter
+  - FaceCoreBasic (7.2.1622)
+  - FaceSDK (7.2.3696):
+    - RegulaCommon (= 9.2.1962)
+  - Flutter (1.0.0)
+  - flutter_face_api (7.2.716):
+    - FaceSDK (= 7.2.3696)
+    - Flutter
+  - flutter_face_core_basic (7.2.235):
+    - FaceCoreBasic (= 7.2.1622)
+    - Flutter
+  - fluttertoast (0.0.2):
+    - Flutter
+  - Google-Maps-iOS-Utils (6.1.3):
+    - GoogleMaps (~> 10.0)
+  - google_maps_flutter_ios (0.0.1):
+    - Flutter
+    - Google-Maps-iOS-Utils (< 7.0, >= 5.0)
+    - GoogleMaps (< 11.0, >= 8.4)
+  - GoogleMaps (10.15.0):
+    - GoogleMaps/Maps (= 10.15.0)
+  - GoogleMaps/Maps (10.15.0)
+  - open_settings_plus (0.0.1):
+    - Flutter
+  - permission_handler_apple (9.3.0):
+    - Flutter
+  - razorpay-core-pod (1.0.9)
+  - razorpay-pod (1.5.8):
+    - razorpay-core-pod (= 1.0.9)
+  - razorpay_flutter (1.1.10):
+    - Flutter
+    - razorpay-pod
+  - RegulaCommon (9.2.1962)
+
+DEPENDENCIES:
+  - cunning_document_scanner (from `.symlinks/plugins/cunning_document_scanner/ios`)
+  - devicelocale (from `.symlinks/plugins/devicelocale/ios`)
+  - Flutter (from `Flutter`)
+  - flutter_face_api (from `.symlinks/plugins/flutter_face_api/ios`)
+  - flutter_face_core_basic (from `.symlinks/plugins/flutter_face_core_basic/ios`)
+  - fluttertoast (from `.symlinks/plugins/fluttertoast/ios`)
+  - google_maps_flutter_ios (from `.symlinks/plugins/google_maps_flutter_ios/ios`)
+  - open_settings_plus (from `.symlinks/plugins/open_settings_plus/ios`)
+  - permission_handler_apple (from `.symlinks/plugins/permission_handler_apple/ios`)
+  - razorpay_flutter (from `.symlinks/plugins/razorpay_flutter/ios`)
+
+SPEC REPOS:
+  trunk:
+    - FaceCoreBasic
+    - FaceSDK
+    - Google-Maps-iOS-Utils
+    - GoogleMaps
+    - razorpay-core-pod
+    - razorpay-pod
+    - RegulaCommon
+
+EXTERNAL SOURCES:
+  cunning_document_scanner:
+    :path: ".symlinks/plugins/cunning_document_scanner/ios"
+  devicelocale:
+    :path: ".symlinks/plugins/devicelocale/ios"
+  Flutter:
+    :path: Flutter
+  flutter_face_api:
+    :path: ".symlinks/plugins/flutter_face_api/ios"
+  flutter_face_core_basic:
+    :path: ".symlinks/plugins/flutter_face_core_basic/ios"
+  fluttertoast:
+    :path: ".symlinks/plugins/fluttertoast/ios"
+  google_maps_flutter_ios:
+    :path: ".symlinks/plugins/google_maps_flutter_ios/ios"
+  open_settings_plus:
+    :path: ".symlinks/plugins/open_settings_plus/ios"
+  permission_handler_apple:
+    :path: ".symlinks/plugins/permission_handler_apple/ios"
+  razorpay_flutter:
+    :path: ".symlinks/plugins/razorpay_flutter/ios"
+
+SPEC CHECKSUMS:
+  cunning_document_scanner: 43a2bda11ef6a33fd68766b287ed056b4caf6a06
+  devicelocale: bd64aa714485a8afdaded0892c1e7d5b7f680cf8
+  FaceCoreBasic: 8dd4be50401c8ca6021ca9fb8cc005aefe3f020d
+  FaceSDK: 2077e3d2d6d91ad70a0e6b97d58979f65a3a8adb
+  Flutter: cabc95a1d2626b1b06e7179b784ebcf0c0cde467
+  flutter_face_api: c8832834492c7e0e7e0f50a998b0bd9fe907b1e3
+  flutter_face_core_basic: e86f4c426917ac6c7b8dd8f114d366495cd315d1
+  fluttertoast: 2c67e14dce98bbdb200df9e1acf610d7a6264ea1
+  Google-Maps-iOS-Utils: bed22fa703c919259b3901449434d60d994fae20
+  google_maps_flutter_ios: 17552876e72723da1d41accc22f03b5f7afbde69
+  GoogleMaps: 306f6ea18af2dc9ef85d98b0d1b41bc7d506df5f
+  open_settings_plus: d19f91e8a04649358a51c19b484ce2e637149d70
+  permission_handler_apple: 4ed2196e43d0651e8ff7ca3483a069d469701f2d
+  razorpay-core-pod: 7ecea8ed3c47751e6a958f6c88126ea068f8c8fc
+  razorpay-pod: 3fc296eacb28a059c55144286ea7c04d33d894f5
+  razorpay_flutter: 0e98e4fcaae27ad50e011d85f66d85e0a008754a
+  RegulaCommon: cbd5190ddd58bddf29dd40a3bd606a1d20cdf091
+
+PODFILE CHECKSUM: 449320c5e00605d7ff8770ce0e1857f533173f2b
+
+COCOAPODS: 1.16.2
